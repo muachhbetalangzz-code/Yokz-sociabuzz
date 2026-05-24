@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LangZz!! - Links</title>
+    <style>
+        /* Reset & Base Style */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body, html {
+            height: 100%;
+            overflow: hidden;
+            background-color: #03050a; 
+        }
+
+        /* Container Utama untuk Partikel */
+        #particles-js {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, #020408 0%, #080d1a 100%);
+            z-index: 1;
+        }
+
+        /* Konten Linktree di atas Partikel */
+        .linktree-container {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 2;
+            width: 90%;
+            max-width: 450px;
+            text-align: center;
+            padding: 40px 25px 35px 25px;
+            background: rgba(4, 7, 15, 0.6);
+            border-radius: 24px;
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(6, 182, 212, 0.2); 
+            box-shadow: 0 0 50px rgba(6, 182, 212, 0.15), 0 10px 40px 0 rgba(0, 0, 0, 0.8);
+            max-height: 90vh;
+            overflow-y: auto;
+        }
+
+        /* Status Online di Atas Kanan */
+        .status-online {
+            position: absolute;
+            top: 15px;
+            right: 20px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            background: rgba(16, 185, 129, 0.15);
+            padding: 4px 10px;
+            border-radius: 20px;
+            border: 1px solid rgba(16, 185, 129, 0.3);
+        }
+
+        .status-dot {
+            width: 8px;
+            height: 8px;
+            background-color: #10b981;
+            border-radius: 50%;
+            box-shadow: 0 0 10px #10b981;
+            animation: pulse 1.5s infinite;
+        }
+
+        .status-text {
+            color: #10b981;
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        @keyframes pulse {
+            0% {
+                transform: scale(0.9);
+                box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7);
+            }
+            70% {
+                transform: scale(1);
+                box-shadow: 0 0 0 8px rgba(16, 185, 129, 0);
+            }
+            100% {
+                transform: scale(0.9);
+                box-shadow: 0 0 0 0 rgba(16, 185, 129, 0);
+            }
+        }
+
+        /* Profil */
+        .profile-img {
+            width: 110px;
+            height: 110px;
+            border-radius: 50%;
+            border: 3px solid #06b6d4; 
+            object-fit: cover;
+            margin-bottom: 18px;
+            box-shadow: 0 0 25px rgba(6, 182, 212, 0.8);
+        }
+
+        .profile-name {
+            color: #ffffff;
+            font-size: 1.6rem;
+            font-weight: 800;
+            margin-bottom: 8px;
+            letter-spacing: 0.5px;
+            text-shadow: 0 0 15px rgba(6, 182, 212, 0.8);
+        }
+
+        .profile-bio {
+            color: #f3f4f6;
+            font-size: 0.95rem;
+            margin-bottom: 30px;
+            line-height: 1.5;
+            font-weight: 500;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        /* Tombol Link */
+        .links-wrapper {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .link-item {
+            display: block;
+            padding: 15px 20px;
+            background: rgba(255, 255, 255, 0.06);
+            color: #ffffff;
+            text-decoration: none;
+            border-radius: 14px;
+            font-weight: 600;
+            transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .link-item:hover {
+            background: #06b6d4; 
+            color: #000000; 
+            transform: scale(1.03);
+            box-shadow: 0 0 25px rgba(6, 182, 212, 0.7);
+        }
+
+        /* Sembunyikan scrollbar */
+        .linktree-container::-webkit-scrollbar {
+            width: 0px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Latar Belakang Rasi Bintang Jelas -->
+    <div id="particles-js"></div>
+
+    <!-- Konten Linktree -->
+    <div class="linktree-container">
+        
+        <!-- Status Online -->
+        <div class="status-online">
+            <span class="status-dot"></span>
+            <span class="status-text">online</span>
+        </div>
+
+        <!-- Foto Profil -->
+        <img src="https://i.ibb.co/BHZj2SvV/bb73d2577388842fc5d836ae3f3396e4.jpg" alt="Profile Picture" class="profile-img">
+        
+        <!-- Nama -->
+        <h1 class="profile-name">LangZz!!</h1>
+        
+        <!-- Bio -->
+        <p class="profile-bio">mau sensivitas atau mau donasi untuk media sociall LanngZz Cuman ini yg real👇👇</p>
+
+        <!-- Daftar Link -->
+        <div class="links-wrapper">
+            <!-- Tombol TikTok -->
+            <a href="https://www.tiktok.com/@langzz_elite?_r=1&_t=ZS-96ZpSW3tNRt" target="_blank" class="link-item">SENSI TERBARU DI TikTok Gw ⚙️</a>
+            
+            <!-- Link Donasi Saweria -->
+            <a href="https://saweria.co/LangZzv2" target="_blank" class="link-item">Link donasi 💵</a>
+            
+            <!-- Link FF BETA Terbaru dari GitHub Pages -->
+            <a href="https://muachhbetalangzz-code.github.io/LangZz-My.id/" target="_blank" class="link-item">LINK FF BETA 🔗</a>
+            
+            <!-- Link Jualan Panel WhatsApp Baru -->
+            <a href="https://whatsapp.com/channel/0029VbCodPaI7BeLvcFk7p3i" target="_blank" class="link-item">Buy panel untuk run bot wa 🤖</a>
+        </div>
+    </div>
+
+    <!-- Load Particles.js Library -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    
+    <!-- Konfigurasi Rasi Bintang Terang (High Visibility) -->
+    <script>
+        particlesJS("particles-js", {
+            "particles": {
+                "number": {
+                    "value": 250, 
+                    "density": { "enable": false } 
+                },
+                "color": { "value": ["#ffffff", "#00f0ff", "#ffffff"] }, 
+                "shape": {
+                    "type": ["circle", "star"], 
+                    "stroke": { "width": 0, "color": "#000000" }
+                },
+                "opacity": {
+                    "value": 0.8, 
+                    "random": false,
+                    "anim": { "enable": true, "speed": 1.5, "opacity_min": 0.4, "sync": false }
+                },
+                "size": {
+                    "value": 4.5, 
+                    "random": true,
+                    "anim": { "enable": false }
+                },
+                "line_linked": {
+                    "enable": true,
+                    "distance": 110, 
+                    "color": "#06b6d4", 
+                    "opacity": 0.35, 
+                    "width": 1.2
+                },
+                "move": {
+                    "enable": true,
+                    "speed": 1.5, 
+                    "direction": "none",
+                    "random": true,
+                    "straight": false,
+                    "out_mode": "out",
+                    "bounce": false
+                }
+            },
+            "interactivity": {
+                "detect_on": "window",
+                "events": {
+                    "onhover": { "enable": true, "mode": "grab" }, 
+                    "onclick": { "enable": true, "mode": "push" }, 
+                    "resize": true
+                },
+                "modes": {
+                    "grab": { "distance": 160, "line_linked": { "opacity": 0.8 } },
+                    "push": { "particles_nb": 4 }
+                }
+            },
+            "retina_detect": true
+        });
+    </script>
+</body>
+</html>
